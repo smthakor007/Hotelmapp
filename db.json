@@ -1,0 +1,79 @@
+{
+  "rooms": [
+    {
+      "id": "1",
+      "name": "Deluxe Sea View",
+      "type": "Deluxe",
+      "price": 150,
+      "features": [
+        "WiFi",
+        "AC",
+        "Sea View",
+        "Mini Bar"
+      ],
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": "2",
+      "name": "Standard Twin Room",
+      "type": "Standard",
+      "price": 80,
+      "features": [
+        "WiFi",
+        "TV",
+        "AC"
+      ],
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": "3",
+      "name": "Luxury Suite",
+      "type": "Suite",
+      "price": 300,
+      "features": [
+        "WiFi",
+        "AC",
+        "Kitchenette",
+        "Jacuzzi"
+      ],
+      "available": false,
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": "4",
+      "name": "Single Economy",
+      "type": "Economic",
+      "price": 50,
+      "features": [
+        "WiFi",
+        "Fan"
+      ],
+      "available": true,
+      "image": "https://img.freepik.com/free-photo/type-entertainment-complex-popular-resort-with-pools-water-parks-turkey-with-more-than-5-million-visitors-year-amara-dolce-vita-luxury-hotel-resort-tekirova-kemer_146671-18728.jpg?semt=ais_hybrid&w=740&q=80"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "6a99",
+      "roomId": "1",
+      "guestName": "Aryan shah",
+      "checkIn": "2026-02-28",
+      "checkOut": "2026-03-03",
+      "guests": "1",
+      "roomName": "Deluxe Sea View",
+      "status": "Confirmed",
+      "totalPrice": 150,
+      "createdAt": "2026-02-25T05:01:26.441Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "password123",
+      "role": "admin"
+    }
+  ]
+}
