@@ -20,7 +20,7 @@ function App() {
             <Route path="/" element={<RoomList />} />
             <Route path="/login" element={<Login />} />
 
-            {/* Protected Routes */}
+          
             <Route element={<PrivateRoute />}>
               <Route path="/book" element={<ReservationForm />} />
               <Route path="/reservations" element={<ReservationList />} />
